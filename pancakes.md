@@ -9,4 +9,6 @@
 * pre-heat pan to medium high (some pans may require aditional oil/grease)
 * pour into frying pan, spread mix or tilt pan to create required shape.
 * cook until solid looking on the top, then turn.
-* cook until required colour achieved, light golden is often a preference.  NB pancakes will soften slightly after leaving the pan.
+* cook until required colour achieved, light golden is often a preference.  NB pancakes will soften slightly after leaving the pan.<br>
+**_Optional_**
+To make fluffier pancakes mix in 1 tsp vinegar or lemon juice just before cooking.
