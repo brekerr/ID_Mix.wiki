@@ -11,5 +11,5 @@ Specifically it is designed to make:
 Version 1 is designed to be quick, simple and practical
 Version 2 will involve more ingredients, have the same cooking properties but be healthier.
 
-"* this list is not exhustive, and only reflects my limited experience of peoples approaches to what they eat.
-"** please conduct your own due diligence on the ingredients as I am not a medical specialist.
+"*" this list is not exhustive, and only reflects my limited experience of peoples approaches to what they eat.
+"**" please conduct your own due diligence on the ingredients as I am not a medical specialist.
